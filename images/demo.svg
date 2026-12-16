@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="257" viewBox="0 0 900 257" role="img" aria-label="global-board: A busy server, run in Studio against a counting fake data store.">
+<style>text{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace;font-size:13px;white-space:pre}@keyframes l0{0%,5.00%{opacity:0}5.60%,94%{opacity:1}100%{opacity:0}}.l0{animation:l0 12.0s infinite}@keyframes l1{0%,7.67%{opacity:0}8.27%,94%{opacity:1}100%{opacity:0}}.l1{animation:l1 12.0s infinite}@keyframes l2{0%,15.33%{opacity:0}15.93%,94%{opacity:1}100%{opacity:0}}.l2{animation:l2 12.0s infinite}@keyframes l3{0%,13.00%{opacity:0}13.60%,94%{opacity:1}100%{opacity:0}}.l3{animation:l3 12.0s infinite}@keyframes l4{0%,15.67%{opacity:0}16.27%,94%{opacity:1}100%{opacity:0}}.l4{animation:l4 12.0s infinite}@keyframes l5{0%,18.33%{opacity:0}18.93%,94%{opacity:1}100%{opacity:0}}.l5{animation:l5 12.0s infinite}@keyframes l6{0%,21.00%{opacity:0}21.60%,94%{opacity:1}100%{opacity:0}}.l6{animation:l6 12.0s infinite}@keyframes l7{0%,23.67%{opacity:0}24.27%,94%{opacity:1}100%{opacity:0}}.l7{animation:l7 12.0s infinite}@keyframes l8{0%,26.33%{opacity:0}26.93%,94%{opacity:1}100%{opacity:0}}.l8{animation:l8 12.0s infinite}</style>
+<rect width="900" height="257" rx="10" fill="#0d1117"/><rect width="900" height="30" rx="10" fill="#161b22"/><rect y="20" width="900" height="10" fill="#161b22"/>
+<text x="16" y="19" fill="#8b949e" style="font-size:12px">Roblox Studio  ·  Output</text>
+<text x="884" y="19" fill="#8b949e" text-anchor="end" style="font-size:12px">global-board</text>
+<text class="l0" x="22" y="61" fill="#8b949e">-- A busy server, run in Studio against a counting fake data store.</text>
+<text class="l1" x="22" y="82" fill="#c9d1d9"></text>
+<text class="l2" x="22" y="103" fill="#79c0ff">&gt; 50 players, every score changes every second, for 10 minutes</text>
+<text class="l3" x="22" y="124" fill="#c9d1d9">score changes                      30,000</text>
+<text class="l4" x="22" y="145" fill="#c9d1d9">GlobalBoard writes to the store       500</text>
+<text class="l5" x="22" y="166" fill="#c9d1d9">writes per minute               50,50,50,50,50,50,50,50,50,50</text>
+<text class="l6" x="22" y="187" fill="#c9d1d9">  One write per player whose score changed, once a minute, instead of one per change.</text>
+<text class="l7" x="22" y="208" fill="#c9d1d9"></text>
+<text class="l8" x="22" y="229" fill="#7ee787">500 writes instead of 30,000, so no &#x27;request was added to queue&#x27;. Free: global-board</text>
+</svg>
